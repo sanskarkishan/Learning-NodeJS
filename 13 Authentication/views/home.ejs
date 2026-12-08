@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+        .card {
+            background: #fff;
+            padding: 48px 40px;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            max-width: 380px;
+            width: 90%;
+        }
+        h1 { font-size: 2rem; color: #2d3748; margin-bottom: 8px; }
+        p { color: #718096; margin-bottom: 32px; }
+        .actions { display: flex; gap: 12px; }
+        .btn {
+            flex: 1;
+            padding: 12px 0;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2); }
+        .btn-primary { background: #667eea; color: #fff; }
+        .btn-outline { border: 2px solid #667eea; color: #667eea; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Welcome</h1>
+        <p>Create an account or log in to continue.</p>
+        <div class="actions">
+            <a class="btn btn-primary" href="/signup">Sign Up</a>
+            <a class="btn btn-outline" href="/login">Login</a>
+        </div>
+    </div>
+</body>
+</html>
